@@ -7,6 +7,13 @@ This project solves the problem of highly imbalanced data, by prioritising **Pre
 * **Dataset**: 284,807 transactions (only 0.17% fraud).
 * **Goal**: Flag fraudulent transactions while minimising customer annoyance (False Positives).
 
+## Data Setup
+I have excluded the raw dataset (`creditcard.csv`) from this repository as the file size (144MB) exceeds GitHub’s standard upload limits.
+To run the training pipeline:
+1. Download the dataset from [Kaggle: Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
+2. Extract the ZIP file and place the `creditcard.csv` file into the `data/raw/` folder.
+3. I have provided a `.gitignore` file to ensure this data remains local while keeping the repository lightweight for code review.
+
 ## Key Insights (EDA)
 1.  **The Night-Time Pattern**: Fraudulent activity doesn't drop off during the night (3 AM - 5 AM) unlike normal human activity.
 2.  **Fraud Amounts Higher**: Fraudsters typically make larger transactions (100-300 USD) compared to the average legitimate purchase (10-50 USD).
